@@ -361,3 +361,6 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Documentação local do projeto (ADRs e SPECs) — não versionada
+docs/

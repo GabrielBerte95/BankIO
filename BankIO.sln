@@ -1,0 +1,130 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35222.181
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BankIO.ContaCorrente.Domain", "src\ContaCorrente\BankIO.ContaCorrente.Domain\BankIO.ContaCorrente.Domain.csproj", "{B1A00001-0000-4000-8000-000000000001}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BankIO.ContaCorrente.Application", "src\ContaCorrente\BankIO.ContaCorrente.Application\BankIO.ContaCorrente.Application.csproj", "{B1A00002-0000-4000-8000-000000000002}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BankIO.ContaCorrente.Infrastructure", "src\ContaCorrente\BankIO.ContaCorrente.Infrastructure\BankIO.ContaCorrente.Infrastructure.csproj", "{B1A00003-0000-4000-8000-000000000003}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BankIO.ContaCorrente.Api", "src\ContaCorrente\BankIO.ContaCorrente.Api\BankIO.ContaCorrente.Api.csproj", "{B1A00004-0000-4000-8000-000000000004}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BankIO.Transferencia.Domain", "src\Transferencia\BankIO.Transferencia.Domain\BankIO.Transferencia.Domain.csproj", "{B1A00005-0000-4000-8000-000000000005}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BankIO.Transferencia.Application", "src\Transferencia\BankIO.Transferencia.Application\BankIO.Transferencia.Application.csproj", "{B1A00006-0000-4000-8000-000000000006}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BankIO.Transferencia.Infrastructure", "src\Transferencia\BankIO.Transferencia.Infrastructure\BankIO.Transferencia.Infrastructure.csproj", "{B1A00007-0000-4000-8000-000000000007}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BankIO.Transferencia.Api", "src\Transferencia\BankIO.Transferencia.Api\BankIO.Transferencia.Api.csproj", "{B1A00008-0000-4000-8000-000000000008}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BankIO.Tarifas.Domain", "src\Tarifas\BankIO.Tarifas.Domain\BankIO.Tarifas.Domain.csproj", "{B1A00009-0000-4000-8000-000000000009}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BankIO.Tarifas.Application", "src\Tarifas\BankIO.Tarifas.Application\BankIO.Tarifas.Application.csproj", "{B1A0000A-0000-4000-8000-00000000000A}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BankIO.Tarifas.Infrastructure", "src\Tarifas\BankIO.Tarifas.Infrastructure\BankIO.Tarifas.Infrastructure.csproj", "{B1A0000B-0000-4000-8000-00000000000B}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BankIO.Tarifas.Worker", "src\Tarifas\BankIO.Tarifas.Worker\BankIO.Tarifas.Worker.csproj", "{B1A0000C-0000-4000-8000-00000000000C}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BankIO.ContaCorrente.Tests", "tests\BankIO.ContaCorrente.Tests\BankIO.ContaCorrente.Tests.csproj", "{B1A0000D-0000-4000-8000-00000000000D}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BankIO.Transferencia.Tests", "tests\BankIO.Transferencia.Tests\BankIO.Transferencia.Tests.csproj", "{B1A0000E-0000-4000-8000-00000000000E}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BankIO.Tarifas.Tests", "tests\BankIO.Tarifas.Tests\BankIO.Tarifas.Tests.csproj", "{B1A0000F-0000-4000-8000-00000000000F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ContaCorrente", "ContaCorrente", "{F0000001-0000-4000-8000-000000000001}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Transferencia", "Transferencia", "{F0000002-0000-4000-8000-000000000002}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tarifas", "Tarifas", "{F0000003-0000-4000-8000-000000000003}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{F0000004-0000-4000-8000-000000000004}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B1A00001-0000-4000-8000-000000000001}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B1A00001-0000-4000-8000-000000000001}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B1A00001-0000-4000-8000-000000000001}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B1A00001-0000-4000-8000-000000000001}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B1A00002-0000-4000-8000-000000000002}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B1A00002-0000-4000-8000-000000000002}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B1A00002-0000-4000-8000-000000000002}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B1A00002-0000-4000-8000-000000000002}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B1A00003-0000-4000-8000-000000000003}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B1A00003-0000-4000-8000-000000000003}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B1A00003-0000-4000-8000-000000000003}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B1A00003-0000-4000-8000-000000000003}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B1A00004-0000-4000-8000-000000000004}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B1A00004-0000-4000-8000-000000000004}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B1A00004-0000-4000-8000-000000000004}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B1A00004-0000-4000-8000-000000000004}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B1A00005-0000-4000-8000-000000000005}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B1A00005-0000-4000-8000-000000000005}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B1A00005-0000-4000-8000-000000000005}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B1A00005-0000-4000-8000-000000000005}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B1A00006-0000-4000-8000-000000000006}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B1A00006-0000-4000-8000-000000000006}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B1A00006-0000-4000-8000-000000000006}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B1A00006-0000-4000-8000-000000000006}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B1A00007-0000-4000-8000-000000000007}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B1A00007-0000-4000-8000-000000000007}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B1A00007-0000-4000-8000-000000000007}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B1A00007-0000-4000-8000-000000000007}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B1A00008-0000-4000-8000-000000000008}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B1A00008-0000-4000-8000-000000000008}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B1A00008-0000-4000-8000-000000000008}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B1A00008-0000-4000-8000-000000000008}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B1A00009-0000-4000-8000-000000000009}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B1A00009-0000-4000-8000-000000000009}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B1A00009-0000-4000-8000-000000000009}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B1A00009-0000-4000-8000-000000000009}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B1A0000A-0000-4000-8000-00000000000A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B1A0000A-0000-4000-8000-00000000000A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B1A0000A-0000-4000-8000-00000000000A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B1A0000A-0000-4000-8000-00000000000A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B1A0000B-0000-4000-8000-00000000000B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B1A0000B-0000-4000-8000-00000000000B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B1A0000B-0000-4000-8000-00000000000B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B1A0000B-0000-4000-8000-00000000000B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B1A0000C-0000-4000-8000-00000000000C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B1A0000C-0000-4000-8000-00000000000C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B1A0000C-0000-4000-8000-00000000000C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B1A0000C-0000-4000-8000-00000000000C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B1A0000D-0000-4000-8000-00000000000D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B1A0000D-0000-4000-8000-00000000000D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B1A0000D-0000-4000-8000-00000000000D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B1A0000D-0000-4000-8000-00000000000D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B1A0000E-0000-4000-8000-00000000000E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B1A0000E-0000-4000-8000-00000000000E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B1A0000E-0000-4000-8000-00000000000E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B1A0000E-0000-4000-8000-00000000000E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B1A0000F-0000-4000-8000-00000000000F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B1A0000F-0000-4000-8000-00000000000F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B1A0000F-0000-4000-8000-00000000000F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B1A0000F-0000-4000-8000-00000000000F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{B1A00001-0000-4000-8000-000000000001} = {F0000001-0000-4000-8000-000000000001}
+		{B1A00002-0000-4000-8000-000000000002} = {F0000001-0000-4000-8000-000000000001}
+		{B1A00003-0000-4000-8000-000000000003} = {F0000001-0000-4000-8000-000000000001}
+		{B1A00004-0000-4000-8000-000000000004} = {F0000001-0000-4000-8000-000000000001}
+		{B1A00005-0000-4000-8000-000000000005} = {F0000002-0000-4000-8000-000000000002}
+		{B1A00006-0000-4000-8000-000000000006} = {F0000002-0000-4000-8000-000000000002}
+		{B1A00007-0000-4000-8000-000000000007} = {F0000002-0000-4000-8000-000000000002}
+		{B1A00008-0000-4000-8000-000000000008} = {F0000002-0000-4000-8000-000000000002}
+		{B1A00009-0000-4000-8000-000000000009} = {F0000003-0000-4000-8000-000000000003}
+		{B1A0000A-0000-4000-8000-00000000000A} = {F0000003-0000-4000-8000-000000000003}
+		{B1A0000B-0000-4000-8000-00000000000B} = {F0000003-0000-4000-8000-000000000003}
+		{B1A0000C-0000-4000-8000-00000000000C} = {F0000003-0000-4000-8000-000000000003}
+		{B1A0000D-0000-4000-8000-00000000000D} = {F0000004-0000-4000-8000-000000000004}
+		{B1A0000E-0000-4000-8000-00000000000E} = {F0000004-0000-4000-8000-000000000004}
+		{B1A0000F-0000-4000-8000-00000000000F} = {F0000004-0000-4000-8000-000000000004}
+	EndGlobalSection
+EndGlobal
