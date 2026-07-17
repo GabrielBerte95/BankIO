@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\BankIO.Transferencia.Domain\BankIO.Transferencia.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

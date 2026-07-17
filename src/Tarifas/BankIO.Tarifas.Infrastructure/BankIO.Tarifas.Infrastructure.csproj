@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\BankIO.Tarifas.Application\BankIO.Tarifas.Application.csproj" />
+  </ItemGroup>
+
+</Project>
