@@ -31,3 +31,5 @@ app.MapControllers();
 app.MigrateDatabase();
 
 app.Run();
+
+public partial class Program;
