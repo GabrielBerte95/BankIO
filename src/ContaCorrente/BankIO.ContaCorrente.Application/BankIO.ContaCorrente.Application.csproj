@@ -1,7 +1,14 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <ItemGroup>
+    <PackageReference Include="FluentValidation" Version="11.11.0" />
+    <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="11.11.0" />
+    <PackageReference Include="MediatR" Version="12.4.1" />
+  </ItemGroup>
+
+  <ItemGroup>
     <ProjectReference Include="..\BankIO.ContaCorrente.Domain\BankIO.ContaCorrente.Domain.csproj" />
+    <ProjectReference Include="..\..\Shared\BankIO.BuildingBlocks\BankIO.BuildingBlocks.csproj" />
   </ItemGroup>
 
 </Project>
