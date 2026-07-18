@@ -3,6 +3,7 @@
   <ItemGroup>
     <ProjectReference Include="..\BankIO.ContaCorrente.Application\BankIO.ContaCorrente.Application.csproj" />
     <ProjectReference Include="..\BankIO.ContaCorrente.Infrastructure\BankIO.ContaCorrente.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\Shared\BankIO.BuildingBlocks.AspNetCore\BankIO.BuildingBlocks.AspNetCore.csproj" />
   </ItemGroup>
 
 </Project>

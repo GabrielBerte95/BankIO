@@ -1,7 +1,6 @@
-using AutoMapper;
 using BankIO.ContaCorrente.Domain.Enums;
 using BankIO.ContaCorrente.Domain.Repositories;
-using BankIO.ContaCorrente.Infrastructure.Persistence.Entities;
+using BankIO.ContaCorrente.Infrastructure.Mapping;
 using Dapper;
 using Movimento = BankIO.ContaCorrente.Domain.Entities.Movimento;
 
@@ -10,11 +9,11 @@ namespace BankIO.ContaCorrente.Infrastructure.Persistence.Repositories;
 public sealed class MovimentoRepository(
     ContaCorrenteDbContext context,
     ISqlConnectionFactory connectionFactory,
-    IMapper mapper) : IMovimentoRepository
+    ContaCorrenteMapper mapper) : IMovimentoRepository
 {
     public async Task AdicionarAsync(Movimento movimento, CancellationToken cancellationToken = default)
     {
-        var entity = mapper.Map<MovimentoEntity>(movimento);
+        var entity = mapper.ToEntity(movimento);
         context.Movimentos.Add(entity);
         await context.SaveChangesAsync(cancellationToken);
     }
