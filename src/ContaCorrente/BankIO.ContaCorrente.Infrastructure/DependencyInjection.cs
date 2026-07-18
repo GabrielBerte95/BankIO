@@ -2,6 +2,7 @@ using BankIO.BuildingBlocks.Idempotency;
 using BankIO.ContaCorrente.Application.Abstractions;
 using BankIO.ContaCorrente.Domain.Repositories;
 using BankIO.ContaCorrente.Infrastructure.Persistence;
+using BankIO.ContaCorrente.Infrastructure.Mapping;
 using BankIO.ContaCorrente.Infrastructure.Persistence.Repositories;
 using BankIO.ContaCorrente.Infrastructure.Security;
 using Microsoft.EntityFrameworkCore;
@@ -22,7 +23,7 @@ public static class DependencyInjection
 
         services.AddScoped<ISqlConnectionFactory>(_ => new SqlConnectionFactory(connectionString));
 
-        services.AddAutoMapper(typeof(DependencyInjection).Assembly);
+        services.AddSingleton<ContaCorrenteMapper>();
 
         services.AddScoped<IContaCorrenteRepository, ContaCorrenteRepository>();
         services.AddScoped<IMovimentoRepository, MovimentoRepository>();
