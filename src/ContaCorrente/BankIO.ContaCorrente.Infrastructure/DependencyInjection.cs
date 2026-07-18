@@ -1,4 +1,9 @@
+using BankIO.BuildingBlocks.Idempotency;
+using BankIO.ContaCorrente.Application.Abstractions;
+using BankIO.ContaCorrente.Domain.Repositories;
 using BankIO.ContaCorrente.Infrastructure.Persistence;
+using BankIO.ContaCorrente.Infrastructure.Persistence.Repositories;
+using BankIO.ContaCorrente.Infrastructure.Security;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
@@ -16,6 +21,14 @@ public static class DependencyInjection
         services.AddDbContext<ContaCorrenteDbContext>(options => options.UseSqlServer(connectionString));
 
         services.AddScoped<ISqlConnectionFactory>(_ => new SqlConnectionFactory(connectionString));
+
+        services.AddAutoMapper(typeof(DependencyInjection).Assembly);
+
+        services.AddScoped<IContaCorrenteRepository, ContaCorrenteRepository>();
+        services.AddScoped<IMovimentoRepository, MovimentoRepository>();
+        services.AddScoped<IIdempotencyStore, IdempotencyStore>();
+        services.AddScoped<INumeroContaGenerator, NumeroContaGenerator>();
+        services.AddSingleton<IPasswordHasher, Pbkdf2PasswordHasher>();
 
         return services;
     }
