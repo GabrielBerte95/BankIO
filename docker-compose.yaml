@@ -6,7 +6,7 @@ services:
     container_name: bankio-sqlserver
     environment:
       ACCEPT_EULA: "Y"
-      MSSQL_SA_PASSWORD: "sa@1234"
+      MSSQL_SA_PASSWORD: "BankIO@2026!"
       MSSQL_PID: "Developer"
     ports:
       - "1433:1433"
@@ -60,7 +60,7 @@ services:
     environment:
       ASPNETCORE_ENVIRONMENT: "Development"
       ASPNETCORE_HTTP_PORTS: "8080"
-      ConnectionStrings__Default: "Server=sqlserver,1433;Database=BankIO.ContaCorrente;User Id=sa;Password=sa@1234;TrustServerCertificate=True;Encrypt=False"
+      ConnectionStrings__Default: "Server=sqlserver,1433;Database=BankIO.ContaCorrente;User Id=sa;Password=BankIO@2026!;TrustServerCertificate=True;Encrypt=False"
       Kafka__BootstrapServers: "kafka:9092"
     ports:
       - "5001:8080"
@@ -78,7 +78,7 @@ services:
     environment:
       ASPNETCORE_ENVIRONMENT: "Development"
       ASPNETCORE_HTTP_PORTS: "8080"
-      ConnectionStrings__Default: "Server=sqlserver,1433;Database=BankIO.Transferencia;User Id=sa;Password=sa@1234;TrustServerCertificate=True;Encrypt=False"
+      ConnectionStrings__Default: "Server=sqlserver,1433;Database=BankIO.Transferencia;User Id=sa;Password=BankIO@2026!;TrustServerCertificate=True;Encrypt=False"
       Kafka__BootstrapServers: "kafka:9092"
     ports:
       - "5002:8080"
@@ -95,7 +95,7 @@ services:
         condition: service_healthy
     environment:
       DOTNET_ENVIRONMENT: "Development"
-      ConnectionStrings__Default: "Server=sqlserver,1433;Database=BankIO.Tarifas;User Id=sa;Password=sa@1234;TrustServerCertificate=True;Encrypt=False"
+      ConnectionStrings__Default: "Server=sqlserver,1433;Database=BankIO.Tarifas;User Id=sa;Password=BankIO@2026!;TrustServerCertificate=True;Encrypt=False"
       Kafka__BootstrapServers: "kafka:9092"
       Tarifa__Valor: "2.00"
 
