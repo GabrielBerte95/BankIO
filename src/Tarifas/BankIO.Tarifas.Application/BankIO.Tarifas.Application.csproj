@@ -1,7 +1,15 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Options" Version="8.0.2" />
+    <PackageReference Include="MediatR" Version="12.4.1" />
+    <PackageReference Include="FluentValidation" Version="11.11.0" />
+    <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="11.11.0" />
+  </ItemGroup>
+
+  <ItemGroup>
     <ProjectReference Include="..\BankIO.Tarifas.Domain\BankIO.Tarifas.Domain.csproj" />
+    <ProjectReference Include="..\..\Shared\BankIO.BuildingBlocks\BankIO.BuildingBlocks.csproj" />
   </ItemGroup>
 
 </Project>

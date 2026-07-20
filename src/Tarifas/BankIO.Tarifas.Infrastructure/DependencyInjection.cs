@@ -1,4 +1,7 @@
+using BankIO.Tarifas.Domain.Repositories;
+using BankIO.Tarifas.Infrastructure.Mapping;
 using BankIO.Tarifas.Infrastructure.Persistence;
+using BankIO.Tarifas.Infrastructure.Persistence.Repositories;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
@@ -16,6 +19,9 @@ public static class DependencyInjection
         services.AddDbContext<TarifasDbContext>(options => options.UseSqlServer(connectionString));
 
         services.AddScoped<ISqlConnectionFactory>(_ => new SqlConnectionFactory(connectionString));
+
+        services.AddSingleton<TarifaMapper>();
+        services.AddScoped<ITarifaRepository, TarifaRepository>();
 
         return services;
     }
