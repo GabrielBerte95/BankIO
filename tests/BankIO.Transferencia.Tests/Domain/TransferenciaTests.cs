@@ -1,6 +1,6 @@
-using BankIO.Transferencia.Domain.Entities;
 using FluentAssertions;
 using Xunit;
+using DomainTransferencia = BankIO.Transferencia.Domain.Entities.Transferencia;
 
 namespace BankIO.Transferencia.Tests.Domain;
 
@@ -9,7 +9,7 @@ public class TransferenciaTests
     [Fact]
     public void Criar_DadosValidos_RetornaSucesso()
     {
-        var resultado = Transferencia.Criar(Guid.NewGuid(), Guid.NewGuid(), 100m);
+        var resultado = DomainTransferencia.Criar(Guid.NewGuid(), Guid.NewGuid(), 100m);
 
         resultado.IsSuccess.Should().BeTrue();
         resultado.Value.Valor.Should().Be(100m);
@@ -20,7 +20,7 @@ public class TransferenciaTests
     [InlineData(-5)]
     public void Criar_ValorNaoPositivo_RetornaInvalidValue(decimal valor)
     {
-        var resultado = Transferencia.Criar(Guid.NewGuid(), Guid.NewGuid(), valor);
+        var resultado = DomainTransferencia.Criar(Guid.NewGuid(), Guid.NewGuid(), valor);
 
         resultado.IsFailure.Should().BeTrue();
         resultado.Error.Code.Should().Be("INVALID_VALUE");
@@ -31,7 +31,7 @@ public class TransferenciaTests
     {
         var idConta = Guid.NewGuid();
 
-        var resultado = Transferencia.Criar(idConta, idConta, 100m);
+        var resultado = DomainTransferencia.Criar(idConta, idConta, 100m);
 
         resultado.IsFailure.Should().BeTrue();
         resultado.Error.Code.Should().Be("INVALID_ACCOUNT");
