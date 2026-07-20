@@ -2,6 +2,7 @@ using BankIO.BuildingBlocks.AspNetCore.Authentication;
 using BankIO.ContaCorrente.Api.Contracts;
 using BankIO.ContaCorrente.Application.Contas.Cadastrar;
 using BankIO.ContaCorrente.Application.Contas.ConsultarSaldo;
+using BankIO.ContaCorrente.Application.Contas.Creditar;
 using BankIO.ContaCorrente.Application.Contas.Inativar;
 using BankIO.ContaCorrente.Application.Contas.Login;
 using BankIO.ContaCorrente.Application.Contas.Movimentar;
@@ -61,6 +62,15 @@ public sealed class ContaCorrenteController(IMediator mediator, IJwtTokenGenerat
         var result = await mediator.Send(
             new MovimentarContaCommand(idConta.Value, request.NumeroContaDestino, request.Senha, request.TipoMovimento, request.Valor),
             cancellationToken);
+
+        return FromResult(result);
+    }
+
+    [HttpPost("movimentacoes/credito")]
+    public async Task<IActionResult> Creditar(CreditarContaRequest request, CancellationToken cancellationToken)
+    {
+        var result = await mediator.Send(
+            new CreditarContaCommand(request.IdConta, request.Valor), cancellationToken);
 
         return FromResult(result);
     }

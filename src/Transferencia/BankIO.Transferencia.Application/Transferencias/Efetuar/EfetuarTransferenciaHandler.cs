@@ -1,3 +1,4 @@
+using BankIO.BuildingBlocks.Messaging;
 using BankIO.BuildingBlocks.Results;
 using BankIO.Transferencia.Application.Abstractions;
 using BankIO.Transferencia.Domain.Repositories;
@@ -8,7 +9,8 @@ namespace BankIO.Transferencia.Application.Transferencias.Efetuar;
 
 public sealed class EfetuarTransferenciaHandler(
     ITransferenciaRepository transferencias,
-    IContaCorrenteClient contaCorrente)
+    IContaCorrenteClient contaCorrente,
+    IMessagePublisher publisher)
     : IRequestHandler<EfetuarTransferenciaCommand, Result>
 {
     public async Task<Result> Handle(EfetuarTransferenciaCommand request, CancellationToken cancellationToken)
@@ -29,6 +31,10 @@ public sealed class EfetuarTransferenciaHandler(
         }
 
         await transferencias.AdicionarAsync(transferencia.Value, cancellationToken);
+
+        await publisher.PublishTransferenciaRealizadaAsync(
+            new TransferenciaRealizada(transferencia.Value.Id, request.IdContaOrigem),
+            cancellationToken);
 
         return Result.Success();
     }

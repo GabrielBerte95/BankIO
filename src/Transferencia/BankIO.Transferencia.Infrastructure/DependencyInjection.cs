@@ -1,4 +1,11 @@
+using BankIO.BuildingBlocks.AspNetCore.Resilience;
+using BankIO.BuildingBlocks.Idempotency;
+using BankIO.Transferencia.Application.Abstractions;
+using BankIO.Transferencia.Domain.Repositories;
+using BankIO.Transferencia.Infrastructure.Clients;
+using BankIO.Transferencia.Infrastructure.Mapping;
 using BankIO.Transferencia.Infrastructure.Persistence;
+using BankIO.Transferencia.Infrastructure.Persistence.Repositories;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
@@ -16,6 +23,16 @@ public static class DependencyInjection
         services.AddDbContext<TransferenciaDbContext>(options => options.UseSqlServer(connectionString));
 
         services.AddScoped<ISqlConnectionFactory>(_ => new SqlConnectionFactory(connectionString));
+
+        services.AddSingleton<TransferenciaMapper>();
+
+        services.AddScoped<ITransferenciaRepository, TransferenciaRepository>();
+        services.AddScoped<IIdempotencyStore, IdempotencyStore>();
+
+        services.AddHttpContextAccessor();
+        services.AddResilientHttpClient<IContaCorrenteClient, ContaCorrenteHttpClient>((_, client) =>
+            client.BaseAddress = new Uri(configuration["ContaCorrenteApi:BaseUrl"]
+                ?? throw new InvalidOperationException("ContaCorrenteApi:BaseUrl não configurada.")));
 
         return services;
     }
