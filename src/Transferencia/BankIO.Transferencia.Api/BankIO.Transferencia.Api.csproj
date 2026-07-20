@@ -1,6 +1,11 @@
 <Project Sdk="Microsoft.NET.Sdk.Web">
 
   <ItemGroup>
+    <PackageReference Include="FluentValidation" Version="12.1.1" />
+    <PackageReference Include="MediatR" Version="12.5.0" />
+  </ItemGroup>
+
+  <ItemGroup>
     <ProjectReference Include="..\BankIO.Transferencia.Application\BankIO.Transferencia.Application.csproj" />
     <ProjectReference Include="..\BankIO.Transferencia.Infrastructure\BankIO.Transferencia.Infrastructure.csproj" />
     <ProjectReference Include="..\..\Shared\BankIO.BuildingBlocks.AspNetCore\BankIO.BuildingBlocks.AspNetCore.csproj" />

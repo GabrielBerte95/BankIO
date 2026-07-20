@@ -1,6 +1,7 @@
 using BankIO.BuildingBlocks.Messaging;
 using BankIO.Tarifas.Application.Abstractions;
 using KafkaFlow;
+using KafkaFlow.Producers;
 
 namespace BankIO.Tarifas.Infrastructure.Messaging;
 

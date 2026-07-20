@@ -1,16 +1,15 @@
 using BankIO.Transferencia.Infrastructure.Persistence.Entities;
 using Riok.Mapperly.Abstractions;
-using Transferencia = BankIO.Transferencia.Domain.Entities.Transferencia;
 
 namespace BankIO.Transferencia.Infrastructure.Mapping;
 
 [Mapper]
 public partial class TransferenciaMapper
 {
-    public partial TransferenciaEntity ToEntity(Transferencia transferencia);
+    public partial TransferenciaEntity ToEntity(Domain.Entities.Transferencia transferencia);
 
-    public Transferencia ToDomain(TransferenciaEntity entity)
-        => Transferencia.Reconstituir(
+    public Domain.Entities.Transferencia ToDomain(TransferenciaEntity entity)
+        => Domain.Entities.Transferencia.Reconstituir(
             entity.Id,
             entity.IdContaCorrenteOrigem,
             entity.IdContaCorrenteDestino,
