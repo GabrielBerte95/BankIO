@@ -10,8 +10,8 @@ public static class HttpClientResilienceExtensions
         where TClient : class
         where TImplementation : class, TClient
     {
-        return (IHttpClientBuilder)services
-            .AddHttpClient<TClient, TImplementation>(configureClient)
-            .AddStandardResilienceHandler();
+        var builder = services.AddHttpClient<TClient, TImplementation>(configureClient);
+        builder.AddStandardResilienceHandler();
+        return builder;
     }
 }
