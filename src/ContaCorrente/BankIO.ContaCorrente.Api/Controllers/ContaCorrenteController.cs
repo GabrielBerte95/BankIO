@@ -15,7 +15,7 @@ namespace BankIO.ContaCorrente.Api.Controllers;
 [Authorize]
 public sealed class ContaCorrenteController(IMediator mediator, IJwtTokenGenerator tokenGenerator) : ApiControllerBase
 {
-    [HttpPost("contas")]
+    [HttpPost("cadastrar-contas")]
     [AllowAnonymous]
     public async Task<IActionResult> Cadastrar(CadastrarContaRequest request, CancellationToken cancellationToken)
     {
