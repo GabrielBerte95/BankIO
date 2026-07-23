@@ -51,6 +51,8 @@ services:
     build:
       context: .
       dockerfile: src/ContaCorrente/BankIO.ContaCorrente.Api/Dockerfile
+      args:
+        BUILD_CONFIGURATION: Debug
     container_name: bankio-contacorrente-api
     depends_on:
       sqlserver:
@@ -69,6 +71,8 @@ services:
     build:
       context: .
       dockerfile: src/Transferencia/BankIO.Transferencia.Api/Dockerfile
+      args:
+        BUILD_CONFIGURATION: Debug
     container_name: bankio-transferencia-api
     depends_on:
       sqlserver:
@@ -87,6 +91,8 @@ services:
     build:
       context: .
       dockerfile: src/Tarifas/BankIO.Tarifas.Worker/Dockerfile
+      args:
+        BUILD_CONFIGURATION: Debug
     container_name: bankio-tarifas-worker
     depends_on:
       sqlserver:
